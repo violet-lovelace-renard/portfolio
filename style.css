@@ -216,6 +216,26 @@ ol {
     margin-top: 0;
 }
 
+.grid-slides {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: 1rem;
+    row-gap: 1rem;
+
+    & > a > img {
+        width: 10rem;
+        border-radius: 25px;
+
+        transition: transform 0.2s;
+
+        &:hover {
+            cursor: pointer;
+            transform: scale(1.1);
+        }
+    }
+}
+
 #splash-container {
     display: flex;
     justify-content: space-evenly;
